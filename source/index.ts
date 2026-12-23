@@ -185,6 +185,10 @@ const getObjectType = (value: unknown): ObjectTypeName | undefined => {
 		return 'HTMLElement';
 	}
 
+	if (objectTypeName === 'File') {
+		return 'Blob';
+	}
+
 	if (isObjectTypeName(objectTypeName)) {
 		return objectTypeName;
 	}

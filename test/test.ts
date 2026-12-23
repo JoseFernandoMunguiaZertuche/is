@@ -203,6 +203,7 @@ const objectTypes = {
 	blob: {
 		fixtures: [
 			new window.Blob(),
+			new window.File(['x'], 'a.csv'),
 		],
 		typename: 'Blob',
 	},
